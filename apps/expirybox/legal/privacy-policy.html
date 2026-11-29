@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>ExpiryBox — Privacy Policy | arifz</title>
+    <meta name="description"
+          content="ExpiryBox privacy policy: on-device item records, scanning, reminders, encrypted backups, optional Pro sync, Google Play and your choices.">
+    <link rel="canonical" href="https://www.arifz.xyz/apps/expirybox/legal/privacy-policy.html">
+    <link rel="stylesheet" href="../../shared/css/legal.css">
+    <link rel="stylesheet" href="../assets/css/legal.css">
+</head>
+<body>
+<main>
+    <header><p class="brand">ExpiryBox · by arifz</p>
+        <h1>Privacy Policy</h1>
+        <p class="meta">Last updated:
+            <time datetime="2026-11-29">November 29, 2026</time>
+            <br>Applies to ExpiryBox for Android, package <strong>xyz.arifz.expirybox</strong>.
+        </p>
+        <p>This policy explains what ExpiryBox stores, what happens when you choose optional online features, and the
+            choices available to you. ExpiryBox is developed by Md Nazmul Haque Arif (“arifz”, “we”, “us”).</p></header>
+    <aside class="summary" aria-label="Privacy at a glance"><strong>Privacy at a glance</strong>
+        <ul>
+            <li>Your item details and attached photos stay in the app’s private storage unless you choose to export or
+                sync them.
+            </li>
+            <li>Scanning is processed on your device. Scans are not uploaded by ExpiryBox.</li>
+            <li>The optional Pro sign-in and sync send limited account information and encrypted records to service
+                providers when you enable them.
+            </li>
+            <li>Backups are encrypted with a password you choose. CSV exports are plain text.</li>
+            <li>ExpiryBox contains no advertising or analytics SDK.</li>
+        </ul>
+    </aside>
+    <nav aria-label="Policy sections"><p><a href="#local">On your device</a> · <a href="#scan">Scanning</a> · <a
+            href="#online">Optional online features</a> · <a href="#backup">Backups</a> · <a
+            href="#deletion">Deletion</a> · <a href="#contact">Contact</a></p></nav>
+    <section aria-labelledby="local"><h2 id="local">1. Information stored on your device</h2>
+        <p>ExpiryBox stores the details you choose to enter so it can organize items and provide reminders. Depending on
+            how you use the app, this can include:</p>
+        <ul>
+            <li>Item names, categories, expiry or renewal dates, opened-on and “use within” dates, quantities, notes,
+                barcode values and reminder preferences.
+            </li>
+            <li>Document details such as issuer, expiry date and a document number. The app masks document numbers in
+                relevant screens; avoid entering details you do not need.
+            </li>
+            <li>Photos you choose to attach to an item. Photos are kept in app-private storage, and image metadata such
+                as location is removed when the app saves them.
+            </li>
+            <li>Shopping-list entries, archive state, item history, app language, appearance and other settings needed
+                for app features.
+            </li>
+            <li>Reminder schedule information and widget settings used to show upcoming items. Depending on your widget
+                privacy settings, item names may appear on your home screen.
+            </li>
+        </ul>
+        <p>The app’s local database is encrypted using SQLCipher, with its key protected by Android Keystore. App lock,
+            screenshot protection and notification privacy are optional device features whose effectiveness depends on
+            your settings and device.</p></section>
+    <section aria-labelledby="scan"><h2 id="scan">2. Camera, document and label scanning</h2>
+        <p>If you choose to scan, the app uses the camera or a selected image to read text, dates, barcodes or document
+            machine-readable zones. Recognition is performed on the device using Google Play services and, for supported
+            scripts, an on-device language pack. ExpiryBox does not upload scan images or results.</p>
+        <p>Images selected or captured for an item are processed for the feature you requested. If you save a photo with
+            the item, its app-private copy remains until you remove it or delete app data. Scanning may be inaccurate;
+            review results before saving them.</p>
+        <p>Camera access is used only when you choose the scan feature. Android controls the permission and you can
+            revoke it in device settings.</p></section>
+    <section aria-labelledby="reminders"><h2 id="reminders">3. Reminders and widgets</h2>
+        <p>ExpiryBox uses Android notifications and scheduled alarms to remind you about dates you entered. Reminder
+            notifications may include item names and dates, depending on your settings. Android, your device
+            manufacturer, battery settings, notification permissions and exact-alarm access affect delivery and what
+            appears on the lock screen.</p>
+        <p>Widgets read selected local item information to display upcoming dates or your shopping list on the home
+            screen. Anyone who can see or access your device or home screen may see that information. You can adjust
+            whether names appear while app lock is enabled and whether documents are included in widgets.</p>
+        <p>The app may reschedule reminders after a restart or time change. Reminder scheduling information is stored
+            locally; it is not a push-notification service.</p></section>
+    <section aria-labelledby="online"><h2 id="online">4. Optional online features and service providers</h2>
+        <p>Core tracking works without an account or internet connection. The offline build does not request internet
+            access. Some app versions may include optional Pro sign-in, subscription and sync features. Nothing is sent
+            to those services until you choose to sign in or use a related feature.</p>
+        <p><strong>Google sign-in and account details.</strong> If you sign in to Pro, Google and Firebase
+            Authentication provide an account identifier, email address and display name to the app. The service uses
+            account and entitlement information to sign you in, manage access and sync. Firebase App Check helps protect
+            requests.</p>
+        <p><strong>Cloud sync.</strong> When you enable sync, selected item and shopping-list records are encrypted on
+            your device before upload using AES-256-GCM. The cloud stores encrypted record content and limited sync
+            metadata, such as record identifiers, update times, deletion state and account identifiers needed to
+            authorize and reconcile sync. Space encryption keys are wrapped by Google Cloud KMS; authorized backend
+            functions can unwrap a key for an authenticated account and its space membership. This protects record
+            contents in cloud storage but is not end-to-end encryption from the service operator. Do not treat cloud
+            sync as a substitute for a separate backup.</p>
+        <p><strong>Subscriptions.</strong> If you purchase Pro, Google Play processes the payment. The app’s backend
+            receives purchase verification information from Google Play and stores subscription status and purchase
+            records to provide or reconcile access. We do not receive your full payment card details. Google Play’s
+            terms and privacy policy also apply.</p>
+        <p>These optional services are provided by Google Firebase (Authentication, Firestore, Functions and App Check),
+            Google Cloud services and Google Play. They process information under their own terms and privacy practices.
+            ExpiryBox has no advertising or analytics SDK and does not sell personal information.</p></section>
+    <section aria-labelledby="sharing"><h2 id="sharing">5. Exports, backups and other apps</h2>
+        <p><strong>Encrypted backups.</strong> You can create a password-protected .ebx backup containing item records
+            and the shopping list. Photos are not included. The backup is encrypted on your device before it is saved to
+            a location you choose. Automatic backup, if enabled, writes to a folder you select; another app or storage
+            provider may sync that folder. We do not receive the file unless you send it to us.</p>
+        <p>Keep your password safe. We cannot recover it or open a backup you send without its password. Anyone who
+            obtains both the file and its password may access its contents.</p>
+        <p><strong>CSV export.</strong> CSV files are not encrypted. They may contain names, dates, notes, barcode or
+            document-number fields. Store them somewhere private and delete copies you no longer need.</p>
+        <p>When you choose a file location, share target, email app or storage provider, that service handles the copy
+            under its own practices. We cannot control, recall or delete copies held by another app, recipient or
+            provider.</p></section>
+    <section aria-labelledby="website"><h2 id="website">6. Google Play and this policy website</h2>
+        <p>Google Play separately processes information needed to distribute, update and operate the app, subject to
+            Google’s terms and privacy policy. The ExpiryBox app does not include ads or analytics. Opening support
+            email, Google Play, or other external links involves those services.</p>
+        <p>When you visit this policy page, your browser and website host process ordinary request information such as
+            an IP address, browser details and requested page to deliver the website. This page does not include
+            advertising or analytics scripts.</p></section>
+    <section aria-labelledby="retention"><h2 id="retention">7. Retention and security</h2>
+        <p>Local records remain on your device until you remove them, clear app storage or uninstall the app. App-level
+            deletion and database maintenance may not immediately overwrite every underlying storage location. Clearing
+            app data or uninstalling removes the app’s local data through Android’s normal app-removal process; it is
+            not a guarantee of forensic secure erasure.</p>
+        <p>If you use Pro, account and sync information is retained while needed to provide the service, maintain
+            account security, administer subscriptions and meet legal obligations. Sync deletion markers may remain
+            temporarily so changes can be propagated to other devices. Subscription and transaction records may be
+            retained as required for financial, fraud-prevention or legal purposes. Google may retain information under
+            its own policies.</p>
+        <p>We use app-private storage, database encryption and encrypted sync records to help protect information. No
+            device, transmission or storage method can be guaranteed completely secure.</p></section>
+    <section aria-labelledby="deletion"><h2 id="deletion">8. Your choices and deletion</h2>
+        <ul>
+            <li>You can edit or remove items, photos, reminders and settings in the app. You can turn off permissions in
+                Android settings.
+            </li>
+            <li>To remove local app data, use Android Settings → Apps → ExpiryBox → Storage → Clear storage/data, or
+                uninstall the app. Menu names vary by device.
+            </li>
+            <li>If you use Pro, choose Delete account in the Pro screen to remove the account and cloud copy associated
+                with it. Items already stored on your phone remain; remove them separately if you want. Owners may need
+                to remove other household members or transfer ownership first.
+            </li>
+            <li>Deleting an account does not cancel a Google Play subscription. Cancel it separately in Google Play.
+                Purchase records may be retained without the account identifier where necessary for subscription
+                administration or legal obligations.
+            </li>
+            <li>Delete exported backups, CSV files and copies in third-party services separately. Clearing app data does
+                not delete those copies.
+            </li>
+        </ul>
+        <p>For a privacy request about information we hold outside your device, email us using the contact details
+            below. We will handle requests in line with applicable law and any record-retention obligations.</p>
+    </section>
+    <section aria-labelledby="children"><h2 id="children">9. Children and other people’s information</h2>
+        <p>ExpiryBox is a general-purpose organizer intended for adults. Do not use it to collect another person’s
+            information unless you have their permission or other appropriate legal authority. The app is not designed
+            for children to submit information to us.</p></section>
+    <section aria-labelledby="changes"><h2 id="changes">10. Changes to this policy</h2>
+        <p>We may update this policy as the app’s features or legal requirements change. The revised date will appear at
+            the top. Where required, we will give additional notice in the app or through another appropriate
+            channel.</p></section>
+    <section aria-labelledby="contact"><h2 id="contact">11. Contact</h2>
+        <p>ExpiryBox is developed by Md Nazmul Haque Arif (arifz). For support or privacy questions, email <a
+                href="mailto:arif991846@gmail.com?subject=ExpiryBox%20privacy">arif991846@gmail.com</a>. If you contact
+            us, we receive the information you choose to include in your message and use it to respond and follow up.
+        </p>
+        <p>Please avoid sending sensitive item details or document numbers unless needed to resolve your request.</p>
+    </section>
+    <footer><a href="../index.html">About ExpiryBox</a> · <a href="terms-of-service.html">Terms of Service</a> · <a
+            href="../../../index.html">arifz.xyz</a></footer>
+</main>
+<nav aria-label="App navigation" style="text-align:center;padding:24px"><a href="../../index.html">All arifz apps</a>
+</nav>
+</body>
+</html>

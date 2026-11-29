@@ -16,6 +16,9 @@
         <loc>https://www.arifz.xyz/apps/dhikr/</loc>
     </url>
     <url>
+        <loc>https://www.arifz.xyz/apps/expirybox/</loc>
+    </url>
+    <url>
         <loc>https://www.arifz.xyz/apps/display-checker/</loc>
     </url>
     <url>
@@ -32,6 +35,12 @@
     </url>
     <url>
         <loc>https://www.arifz.xyz/apps/dhikr/legal/privacy-policy.html</loc>
+    </url>
+    <url>
+        <loc>https://www.arifz.xyz/apps/expirybox/legal/privacy-policy.html</loc>
+    </url>
+    <url>
+        <loc>https://www.arifz.xyz/apps/expirybox/legal/terms-of-service.html</loc>
     </url>
     <url>
         <loc>https://www.arifz.xyz/apps/display-checker/legal/privacy-policy.html</loc>

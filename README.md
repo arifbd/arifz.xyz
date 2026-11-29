@@ -19,5 +19,6 @@ I'm **Nazmul Haque Arif**, also known as **arifz** — a Lead Software Engineer 
 | [CareDose](https://www.arifz.xyz/apps/caredose/) | Medicine reminders and family dose tracking. |
 | [Dhikr](https://www.arifz.xyz/apps/dhikr/) | Tasbeeh and zikr counter. |
 | [Display Checker](https://www.arifz.xyz/apps/display-checker/) | Screen and touch tests. |
+| [ExpiryBox](https://www.arifz.xyz/apps/expirybox/) | Expiry dates, reminders and shopping lists. |
 | [GolpoTwist](https://www.arifz.xyz/apps/golpotwist/) | Interactive Bangla stories with branching choices. |
 | [Password Generator](https://www.arifz.xyz/apps/password-generator/) | Password generation and strength analysis. |

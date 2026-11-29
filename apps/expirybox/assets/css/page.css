@@ -1,0 +1,97 @@
+.hero h1 {
+    font-size: clamp(42px, 5vw, 66px);
+}
+
+.hero-preview {
+    transform: none;
+}
+
+.hero-preview figure {
+    max-width: 310px;
+}
+
+.eyebrow {
+    font-size: 12px;
+}
+
+.app-label small {
+    font-size: 12px;
+}
+
+.preview-topline {
+    font-size: 12px;
+}
+
+.use-case-grid .number,
+.test-item > span {
+    font-size: 12px;
+}
+
+.feature-number {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    color: var(--accent);
+    font-size: 14px;
+}
+
+.medical-note {
+    margin-block: 0 48px;
+}
+
+.screenshot-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 36px 22px;
+}
+
+.screenshot-grid figure {
+    min-width: 0;
+}
+
+.screenshot-grid img {
+    width: 100%;
+    max-width: 260px;
+    margin-inline: auto;
+    border-radius: 18px;
+    border: 1px solid var(--line);
+}
+
+.screenshot-grid figcaption {
+    max-width: 260px;
+    margin: 12px auto 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.screenshot-grid figcaption span {
+    color: var(--accent);
+    margin-right: 8px;
+}
+
+.quiet-note {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+    .screenshot-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 14px;
+    }
+}
+
+@media (max-width: 640px) {
+    .hero h1 {
+        font-size: clamp(38px, 10vw, 54px);
+    }
+}
+
+@media (max-width: 380px) {
+    .screenshot-grid {
+        grid-template-columns: 1fr;
+    }
+}
