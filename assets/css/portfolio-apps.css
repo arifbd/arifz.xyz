@@ -65,6 +65,12 @@
     text-decoration: none;
 }
 
+#personal-projects .app-showcase-actions {
+    display: flex;
+    flex-shrink: 0;
+    gap: 12px;
+}
+
 #personal-projects .app-showcase-link:hover {
     background: var(--surface-raised);
 }
@@ -90,5 +96,9 @@
     #personal-projects .app-showcase-link {
         width: 100%;
         text-align: center;
+    }
+    #personal-projects .app-showcase-actions {
+        width: 100%;
+        flex-direction: column;
     }
 }
